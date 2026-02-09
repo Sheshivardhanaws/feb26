@@ -1,3 +1,3 @@
 FROM ubuntu
 WORKDIR /APP
-CMD["sleep","1000"] 
+CMD ["sleep","1000"] 
